@@ -4,5 +4,25 @@
   "maintenance": false,
   "maintenance_msg": "التطبيق متوقف حالياً للصيانة. سنعود للعمل قريباً.",
   "url": "https:\/\/t.me\/SIFOM4",
-  "msg": "يتوفر تحديث جديد لتطبيق S4XTUNNEL. يرجى تحميله للمتابعة."
+  "msg": "يتوفر تحديث جديد لتطبيق S4XTUNNEL. يرجى تحميله للمتابعة.",
+  "cfg_ver": 1,
+  "servers": [
+    {
+      "id": "srv_1796509475624_298",
+      "name": "ACON-Devv-TROJAN-gRPC-443",
+      "type": "V2RAY",
+      "host": "pme.acon-script.store",
+      "port": 443,
+      "user": "DEVV-ACON",
+      "pass": "",
+      "sni": "youtube.com",
+      "uri": "trojan:\/\/DEVV-ACON@pme.acon-script.store:443?mode=gun&security=tls&type=grpc&serviceName=acon-trojan-grpc&authority=pme.acon-script.store&sni=pme.acon-script.store#ACON-Devv-TROJAN-gRPC-443"
+    }
+  ],
+  "hosts": [],
+  "broadcast": {
+    "id": 1796590139152,
+    "title": "s4xdz",
+    "body": "تم تحديث. تطبيق ليوم 🥳"
+  }
 }
