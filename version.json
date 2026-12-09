@@ -39,9 +39,10 @@
       "payload": "CONNECT [host_port] [protocol][crlf]Host: youtube.com[crlf][crlf]"
     }
   ],
+  "telemetry_url": "https:\/\/s4xdz-95532-default-rtdb.firebaseio.com",
   "broadcast": {
-    "id": 1796836650883,
+    "id": 1796838744234,
     "title": "s4xdz",
-    "body": "صباح الخير"
+    "body": "مرحبا بيك في s4xvpn dz"
   }
 }
