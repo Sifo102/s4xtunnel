@@ -1,25 +1,44 @@
 {
   "version": 2,
   "min_version": 2,
-  "maintenance": false,
+  "maintenance": true,
   "maintenance_msg": "التطبيق متوقف حالياً للصيانة. سنعود للعمل قريباً.",
   "url": "https:\/\/t.me\/SIFOM4",
   "msg": "يتوفر تحديث جديد لتطبيق S4XTUNNEL. يرجى تحميله للمتابعة.",
   "cfg_ver": 1,
   "servers": [
     {
-      "id": "srv_1796509475624_298",
-      "name": "ACON-Devv-TROJAN-gRPC-443",
-      "type": "V2RAY",
-      "host": "pme.acon-script.store",
-      "port": 443,
-      "user": "DEVV-ACON",
+      "id": "srv_1796623785964_306",
+      "name": "s4xdz",
+      "type": "SSH",
+      "host": "142.202.48.87",
+      "port": 1270,
+      "user": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "pass": "",
-      "sni": "youtube.com",
-      "uri": "trojan:\/\/DEVV-ACON@pme.acon-script.store:443?mode=gun&security=tls&type=grpc&serviceName=acon-trojan-grpc&authority=pme.acon-script.store&sni=pme.acon-script.store#ACON-Devv-TROJAN-gRPC-443"
+      "sni": "",
+      "uri": ""
     }
   ],
-  "hosts": [],
+  "hosts": [
+    {
+      "id": "hst_1796623776568_645",
+      "name": "youtube",
+      "icon": "SNAPCHAT",
+      "mode": "PAYLOAD",
+      "host": "34.43.46.91",
+      "port": 80,
+      "payload": "CONNECT [host_port] [protocol][crlf]Host: youtube.com[crlf][crlf]"
+    },
+    {
+      "id": "hst_1796623898334_36",
+      "name": "يوتيوب",
+      "icon": "YOUTUBE",
+      "mode": "PAYLOAD",
+      "host": "34.43.46.91",
+      "port": 80,
+      "payload": "CONNECT [host_port] [protocol][crlf]Host: youtube.com[crlf][crlf]"
+    }
+  ],
   "broadcast": {
     "id": 1796622187294,
     "title": "s4xdz",
