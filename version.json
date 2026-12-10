@@ -5,7 +5,7 @@
   "maintenance_msg": "التطبيق متوقف حالياً للصيانة. سنعود للعمل قريباً.",
   "url": "https:\/\/t.me\/SIFOM4",
   "msg": "يتوفر تحديث جديد لتطبيق S4XTUNNEL. يرجى تحميله للمتابعة.",
-  "cfg_ver": 1,
+  "cfg_ver": 1796918033785,
   "servers": [],
   "hosts": [
     {
@@ -16,6 +16,15 @@
       "host": "34.43.46.91",
       "port": 80,
       "payload": "CONNECT [host_port] [protocol][crlf]Host: youtube.com[crlf][crlf]"
+    },
+    {
+      "id": "hst_1796917960882_959",
+      "name": "snapchat",
+      "icon": "SNAPCHAT",
+      "mode": "PAYLOAD",
+      "host": "34.43.46.91",
+      "port": 443,
+      "payload": "CONNECT [host_port] [protocol][crlf]Host: api.snapchat.com[crlf][crlf]"
     }
   ],
   "telemetry_url": "https:\/\/s4xdz-95532-default-rtdb.firebaseio.com",
